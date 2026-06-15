@@ -1,0 +1,57 @@
+Sameer Showkkath
+Python Full Stack Developer
+
+Contact
+Email: sameercoranamcode@gmail.com
+Phone: 7025196538
+Location: Palakkad, Kerala, India
+
+Professional Summary
+Passionate Python Full Stack Developer with expertise in Django, React.js, JavaScript, MySQL, and modern web technologies. I build scalable, responsive, and user-friendly web applications that solve real-world problems.
+
+Core Skills
+- Python
+- Django
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- Bootstrap
+- MySQL
+- REST APIs
+- Git & GitHub
+- Responsive Design
+- Machine Learning
+
+Experience
+Techolas Technologies
+Python Full Stack Intern
+August 2025 - March 2026
+- Built responsive web applications
+- Developed frontend interfaces using HTML, CSS, Bootstrap, and JavaScript
+- Worked with MySQL databases
+- Created and integrated REST APIs
+- Collaborated on full-stack projects
+
+Projects
+- Photography Contest Website
+  Responsive website with interactive UI using HTML, CSS, Bootstrap, and JavaScript.
+
+- Personal Portfolio Website
+  Professional responsive portfolio showcasing skills, projects, and contact information.
+
+- Movie Review Website
+  Built using React.js for browsing movies and reading reviews.
+
+- Electric Vehicle Price Prediction
+  Machine Learning project using Python to predict EV prices based on vehicle specifications.
+
+Education
+Bachelor of Computer Application (BCA)
+Bharathiar University
+CGPA: 6.8
+
+Certifications
+- Python Full Stack Development
+- Generative AI for Beginners - Simplilearn
+- Gemini for Google Workspace - Google Cloud
